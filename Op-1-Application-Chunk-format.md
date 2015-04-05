@@ -26,5 +26,5 @@ The JSON string in "data" contains the following fields:
 | fx_type | "cwo", "delay" |
 | fx_params | An 8 element array of Strings.  |
 | lfo_active | True or False |
-| lfo_type | "bend", "tremelo" |
+| lfo_type | "bend", "random", "tremelo" |
 | lfo_params | An 8 element array of integers. |
