@@ -1,4 +1,4 @@
-The Application Specific chunk of an Op1 Drum Kit aiff contains:
+The Application Specific chunk of an Op1 aiff contains:
 
 | Chunk field | Type | Description |
 | ----------- | ---- | ----------- |
@@ -7,7 +7,7 @@ The Application Specific chunk of an Op1 Drum Kit aiff contains:
 | applicationSignature | OSType | the string "op-1" |
 | data | char[] | a JSON string |
 
-The JSON string in "data" contains the following fields:
+For drum kits, the JSON string in "data" contains the following fields:
 
 | Field name    | Notes             |
 | ----------    | -------------     |
