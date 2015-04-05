@@ -19,12 +19,12 @@ The JSON string in "data" contains the following fields:
 | start         | A 24 element array of integers. Possibly the number of the sample frame that the sample starts at (yet to be researched) |
 | end           | A 24 element array of integers. Possibly the number of the sample frame that the sample ends at (yet to be researched) |
 | playmode      | A 24 element array of integers. 4096 is the value for the playmode "->". 8192 is the value for the playmode "->\|". 20480 is the value for the loop playmode. |
-| reverse | |
-| volume | |
-| dyna_env | |
-| fx_active | |
-| fx_type | |
-| fx_params | "cwo", "delay"    |
-| lfo_active | |
-| lfo_type | |
-| lfo_params | |
+| reverse | A 24 element array of integers. |
+| volume | A 24 element array of integers. |
+| dyna_env | An 8 element array of integers. |
+| fx_active | True or False |
+| fx_type | "cwo", "delay" |
+| fx_params | An 8 element array of Strings.  |
+| lfo_active | True or False |
+| lfo_type | "bend", "tremelo" |
+| lfo_params | An 8 element array of integers. |
