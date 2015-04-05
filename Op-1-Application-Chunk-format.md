@@ -1,9 +1,13 @@
 The Application Specific chunk of an Op1 Drum Kit aiff contains:
 
-chunkId - ID, the string "APPL"
-chunkSize - long, the size of the chunk in bytes, not including the chunkId or chunkSize
-applicationSignature - OSType, the string "op-1"
-data - char[], a JSON string containing the following fields
+| Chunk field | Type | Description |
+| ----------- | ---- | ----------- |
+| chunkId | ID | the string "APPL" |
+| chunkSize | long | the size of the chunk in bytes, not including the chunkId or chunkSize |
+| applicationSignature | OSType | the string "op-1" |
+| data | char[] | a JSON string |
+
+The JSON string in "data" contains the following fields:
 
 | Field name    | Notes             |
 | ----------    | -------------     |
