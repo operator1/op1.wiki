@@ -1,5 +1,15 @@
+The Application Specific chunk of an Op1 Drum Kit aiff contains:
 
+chunkId - ID, the string "APPL"
+chunkSize - long, the size of the chunk in bytes, not including the chunkId or chunkSize
+applicationSignature - OSType, the string "op-1"
+data - char[], a JSON string containing the following fields
 
 | Field name    | Notes             |
 | ----------    | -------------     |
+| drum_version  | contains the value 1 in all drum kits I have seen |
+| type          | contains the value "drum" for a drum kit |
+| name          | I saw the string "user" in a drum kit I created with the Drum Utility. I saw a snapshot timestamp ("20450912_0849") for a drum kit I saved to the snapshots folder by pressing and holding one of the preset buttons. |
+| octave        | Which octave the kit was configured with. Suspect the values are -4 to +4 |
+| pitch         | A 24 element array of integers.
 | fx_type       | "cwo", "delay"    |
