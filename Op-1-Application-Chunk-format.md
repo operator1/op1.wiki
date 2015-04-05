@@ -24,7 +24,7 @@ The JSON string in "data" contains the following fields:
 | dyna_env | An 8 element array of integers. |
 | fx_active | True or False |
 | fx_type | "cwo", "delay" |
-| fx_params | An 8 element array of Strings.  |
+| fx_params | An 8 element array of integers.  |
 | lfo_active | True or False |
 | lfo_type | "bend", "random", "tremelo" |
 | lfo_params | An 8 element array of integers. |
