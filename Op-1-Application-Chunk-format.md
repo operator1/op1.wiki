@@ -23,8 +23,8 @@ For drum kits, the JSON string in "data" contains the following fields:
 | volume | A 24 element array of integers. |
 | dyna_env | An 8 element array of integers. |
 | fx_active | True or False |
-| fx_type | "cwo", "delay" |
+| fx_type | "cwo", "delay", "grid" |
 | fx_params | An 8 element array of integers.  |
 | lfo_active | True or False |
-| lfo_type | "bend", "random", "tremelo" |
+| lfo_type | "bend", "random", "tremelo", "value" |
 | lfo_params | An 8 element array of integers. |
